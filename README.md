@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Shashank Sharma a BCA Student learning full stack Web development.<br>I have complete frontend and I can confidently build responsive and dynamic website using React and Tailwind.<br>Currently I'm learning Backend development to upscale my skills.<br>My goal is a become expert full stack developer. and build scalable and high quality web applications.<br>
+I'm Shashank Sharma a BCA Student learning full stack Web development.<br>I have complete frontend and I can confidently build responsive and dynamic website using React and Tailwind CSS.<br>Currently I'm learning Backend using Nodejs, Expressjs and MongoDB development to upscale my skills.<br>My goal is a become expert full stack developer. and build scalable and high quality web applications.<br>
 
 
 ## 🌐 Socials:
